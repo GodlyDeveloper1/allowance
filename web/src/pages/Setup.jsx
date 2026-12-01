@@ -29,7 +29,7 @@ export default function Setup() {
   const [running, setRunning] = useState(false);
   const [done, setDone] = useState(null);
 
-  useEffect(() => { if (chainId === 177) { setUseTestToken(false); setDeposit("1"); } }, [chainId]);
+  useEffect(() => { if (chainId === 177) setDeposit("5"); }, [chainId]); // mainnet: test dollars cost nothing but gas
   // Pick up the running agents' addresses, but only if they're set up for the network chosen here
   // (otherwise a local demo's test wallets could end up guarding a real vault).
   const [running4, setRunning4] = useState({ agent: null, seller: null });
@@ -159,7 +159,7 @@ export default function Setup() {
           <div className="tile c stack" style={{ flex: "1 1 380px", gap: 12 }}>
             <div className="label" style={{ fontWeight: 600 }}>Which dollars</div>
             <div className="row wrap" style={{ gap: 8 }}>
-              <button className={`pill ${useTestToken ? "k" : "w"}`} disabled={chainId === 177} onClick={() => setUseTestToken(true)}>Test dollars (tUSD)</button>
+              <button className={`pill ${useTestToken ? "k" : "w"}`} onClick={() => setUseTestToken(true)}>Test dollars (tUSD)</button>
               <button className={`pill ${!useTestToken ? "k" : "w"}`} onClick={() => setUseTestToken(false)}>A stablecoin I have</button>
             </div>
             {!useTestToken && <Field label="Stablecoin address (the USDC HSP settles in)" value={tokenAddr} onChange={setTokenAddr} placeholder="0x…" bad={tokenAddr && !isAddress(tokenAddr)} />}

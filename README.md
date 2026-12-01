@@ -1,6 +1,6 @@
 # Allowance — the spending tool anyone using AI agents needs
 
-**Live:** https://allowance-pearl.vercel.app · **Vault on HSK testnet:** [0x5800…6ba8](https://testnet-explorer.hsk.xyz/address/0x5800d06414e8aea399e1acc855e4c4835f746ba8)
+**Live:** https://allowance-pearl.vercel.app · **Demo video:** https://youtu.be/MSt4ZWG3e-E · **Vault on HSK testnet:** [0x5800…6ba8](https://testnet-explorer.hsk.xyz/address/0x5800d06414e8aea399e1acc855e4c4835f746ba8)
 
 **Agents can pay each other now. Allowance is the spending tool that makes it safe to let them.**
 

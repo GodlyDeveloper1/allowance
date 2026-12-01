@@ -9,7 +9,7 @@ Deadline: **Wed Dec 2, 20:00 Pacific (Dec 3, 13:00 KST)**.
 
 **Name:** Allowance
 
-**Tagline (one line):** The spending limit for AI agents. Agents can pay each other now; Allowance is what makes it safe to let them.
+**Tagline (one line):** The spending tool anyone using AI agents needs. Agents can pay each other now; Allowance is what makes it safe to let them.
 
 **Track:** Agent Payments & A2A Settlement (HSP)
 
@@ -60,7 +60,7 @@ Look: same as the site: yellow `#FFD84D`, black, white, Montserrat. Fast cuts, b
 | Time | On screen | Voice-over |
 | --- | --- | --- |
 | 0:00–0:08 | Black screen, big yellow text slams in: **"Agents can pay each other now."** then **"Would you give one your card?"** | "AI agents can pay each other now. Would you hand one your card?" |
-| 0:08–0:18 | Landing page hero: padlock floats, chips drift as you scroll. | "This is Allowance: the spending limit for AI agents. You set the rules, and the chain enforces them." |
+| 0:08–0:18 | Landing page hero: padlock floats, chips drift as you scroll. | "This is Allowance: the spending tool anyone using AI agents needs. You set the rules, and the chain enforces them." |
 | 0:18–0:35 | Rules page: type the sentence; the black card fills in line by line. | "I write my rules the way I'd say them. Twenty dollars a day on data, two dollars per call, only verified agents, and ask me above ten." |
 | 0:35–0:50 | Setup: Create my vault, MetaMask confirms; the steps tick yellow. | "One signature locks them into a vault on HSK Chain. My agent never holds my money; the vault does." |
 | 0:50–1:20 | Dashboard: press Run research agent. Payments drop into the feed, the dial sweeps, numbers count up. Cut to Activity page steps. | "Now my research agent buys market data from another agent, Datahound, one call at a time. Each payment goes through HSP: the vault checks the rules, releases exactly one payment, the agent signs, and it settles on-chain." |

@@ -64,7 +64,7 @@ export default function Landing() {
               Give your AI<br />agent an<br />allowance.
             </h1>
             <p className="in" style={{ fontSize: "clamp(17px, 1.5vw, 21px)", fontWeight: 500, lineHeight: 1.5, maxWidth: 520, margin: "28px 0 0", animationDelay: ".26s" }}>
-              Agents can pay each other now. Allowance is the spending limit that makes it safe to let them. Write the rules in plain English; the chain enforces them.
+              Agents can pay each other now. Allowance is the spending tool anyone using AI agents needs. Write the rules in plain English; the chain enforces them.
             </p>
             <div className="row wrap in" style={{ marginTop: 32, animationDelay: ".34s" }}>
               <a href="/setup" className="btn k" style={{ minHeight: 60, padding: "0 30px", fontSize: 16 }}>Set an allowance →</a>

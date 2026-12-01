@@ -10,14 +10,14 @@ import { Spinner } from "../components/bits.jsx";
 import { WalletMenu } from "../components/wallet.jsx";
 
 const NETS = [
-  { id: 133, name: "HSK testnet", note: "Free test money. Start here." },
-  { id: 177, name: "HSK mainnet", note: "Real money. Keep amounts tiny." },
+  { id: 177, name: "HSK mainnet", note: "The real chain. Costs a little HSK for gas." },
+  { id: 133, name: "HSK testnet", note: "Free test money, for practice." },
   { id: 31337, name: "Local chain", note: "For development on this computer." },
 ];
 
 export default function Setup() {
   const { config, updateConfig, account, connectWallet, notify } = useApp();
-  const [chainId, setChainId] = useState(config.chainId || 133);
+  const [chainId, setChainId] = useState(config.chainId || 177);
   const [text, setText] = useState(() => sessionStorage.getItem("allowance:draftRules") || DEFAULT_RULES);
   const { compiled, thinking } = useCompiled(text, config.agentUrl);
   const [useTestToken, setUseTestToken] = useState(true);

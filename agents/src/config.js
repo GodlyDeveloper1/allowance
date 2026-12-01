@@ -22,7 +22,7 @@ const req = (k) => {
 };
 
 export const config = {
-  network: env.NETWORK || "hskTestnet",
+  network: env.NETWORK || "hskMainnet",
   get chain() { return chains[this.network]; },
   rpcUrl: env.RPC_URL, // optional override
   vault: () => req("VAULT_ADDRESS"),

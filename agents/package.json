@@ -1,0 +1,28 @@
+{
+  "name": "allowance-agents",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "keys": "node scripts/keys.mjs",
+    "sim": "node src/hsp/sim-server.js",
+    "data": "node src/data-agent.js",
+    "pay": "node src/payment-agent.js",
+    "local:deploy": "node scripts/deploy-local.mjs",
+    "start": "node scripts/start-all.mjs",
+    "local": "node scripts/local-demo.mjs",
+    "local:approve": "node --env-file=.env.local scripts/owner-local.mjs approve",
+    "local:deny": "node --env-file=.env.local scripts/owner-local.mjs deny"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.3",
+    "viem": "^2.58.8"
+  }
+}

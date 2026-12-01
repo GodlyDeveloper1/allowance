@@ -8,6 +8,7 @@ export function loadConfig() {
   try { c = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch {}
   if (q.get("vault")) c.vault = q.get("vault");
   if (q.get("chain")) c.chainId = Number(q.get("chain"));
+  if (q.get("vault")) { try { localStorage.setItem(KEY, JSON.stringify(c)); } catch {} } // a shared link sticks
   const v = import.meta.env.VITE_VAULT_ADDRESS;
   return { chainId: Number(import.meta.env.VITE_CHAIN_ID || 177), agentUrl: import.meta.env.VITE_AGENT_URL || "http://localhost:4001", ...(v ? { vault: v } : {}), ...c };
 }

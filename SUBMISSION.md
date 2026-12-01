@@ -14,7 +14,8 @@ Deadline: **Wed Dec 2, 20:00 Pacific (Dec 3, 13:00 KST)**.
 **Track:** Agent Payments & A2A Settlement (HSP)
 
 **Links:**
-- Live site: https://allowance-pearl.vercel.app
+- Live site (HSK Chain mainnet by default): https://allowance-pearl.vercel.app
+- Live demo vault on HSK testnet: https://allowance-pearl.vercel.app/app?chain=133&vault=0x5800d06414e8aea399e1acc855e4c4835f746ba8
 - Code: `https://github.com/GodlyDeveloper1/allowance`
 - Demo video: `<youtube link>`
 - Vault on HSK testnet: `0x5800d06414e8aea399e1acc855e4c4835f746ba8` (https://testnet-explorer.hsk.xyz/address/0x5800d06414e8aea399e1acc855e4c4835f746ba8)
